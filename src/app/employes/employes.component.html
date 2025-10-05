@@ -1,0 +1,26 @@
+<div class="container">
+    <div class="card shadow mb-4">
+        <div class="card-body">
+               <table class="table table-striped">
+                 <thead>
+                    <tr>
+                        <th>Liste de Employe</th>
+                    </tr>
+                </thead>
+          <tr> <th>Id</th><th>Nom</th> <th>Salaire</th>  <th>Date</th> </tr>
+               
+                @for (employe of employes; track employe)
+                {
+                <tbody>
+                     <tr >
+                            <td>{{employe.idEmploye}}</td>
+                            <td>{{employe.nomEmploye}}</td>
+                            <td>{{employe.salaireEmploye}}</td>
+                            <td>{{employe.dateEmploye|date:'dd/MM/yyyy'}}</td> 
+                          </tr>                                    
+                </tbody>
+                }
+            </table>
+        </div>
+    </div>
+</div>
